@@ -1,0 +1,734 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ANTASAN e-Stroke Care — Sistem Pemantauan Stroke Mandiri</title>
+  <meta name="description" content="Website resmi ANTASAN e-Stroke Care. Aplikasi sistem telenursing stroke mandiri di Desa Antasan Senor Ilir, dikembangkan oleh mahasiswa Keperawatan FKIK Universitas Lambung Mangkurat.">
+  <meta name="keywords" content="Antasan, e-Stroke Care, Telenursing Stroke, Rehabilitasi Stroke, ULM, FKIK ULM, Keperawatan, Desa Antasan, FAST, ROM">
+  <meta name="author" content="PPK Ormawa HIMA Jurusan Keperawatan FKIK ULM 2026">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/images/Logo Launcher Apps.png">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+  
+  <!-- Boxicons CDN for premium icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/boxicons@2.1.4/css/boxicons.min.css">
+</head>
+<body>
+
+  <!-- Header Navigation -->
+  <header class="header">
+    <div class="container nav-container">
+      <a href="#home" class="logo">
+        <img src="assets/images/logo_antasan.png" alt="Logo ANTASAN" class="logo-img">
+        <div class="logo-text">
+          <span>ANTASAN</span>
+          <span>e-Stroke Care</span>
+        </div>
+      </a>
+      
+      <nav class="nav-menu">
+        <a href="#home" class="nav-link">Beranda</a>
+        <a href="#features" class="nav-link">Fitur Utama</a>
+        <a href="#collaboration" class="nav-link">Alur Kerja</a>
+        <a href="#education" class="nav-link">Edukasi Stroke</a>
+        <a href="#download" class="nav-link">Unduh App</a>
+        <a href="#faq" class="nav-link">FAQ</a>
+      </nav>
+      
+      <button class="nav-toggle" aria-label="Toggle Navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <span class="badge badge-primary">PPK Ormawa FKIK ULM 2026</span>
+        <h1 style="margin-top: 12px;">Sistem Pemantauan Stroke Mandiri <span>(Telenursing)</span></h1>
+        <p class="hero-tagline">Kolaborasi Terbaik untuk Pemulihan Pasca-Stroke di Rumah</p>
+        <p class="hero-description">
+          ANTASAN e-Stroke Care memfasilitasi monitoring kondisi kesehatan mandiri bagi penyintas stroke di Desa Antasan Senor Ilir secara terintegrasi antara Pendamping (Caregiver), Kader Kesehatan, dan Tenaga Kesehatan (Nakes) secara real-time.
+        </p>
+        <div class="hero-ctas">
+          <a href="#download" class="btn btn-primary"><i class="bx bx-download"></i> Unduh Aplikasi</a>
+          <a href="#education" class="btn btn-secondary"><i class="bx bx-book-open"></i> Baca Edukasi</a>
+        </div>
+        <div class="hero-meta">
+          <div class="hero-meta-item">
+            <i class="bx bx-check-shield"></i>
+            <span>Verifikasi Klinis Nakes</span>
+          </div>
+          <div class="hero-meta-item">
+            <i class="bx bx-cloud-download"></i>
+            <span>Dukungan Mode Offline</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="hero-visual">
+        <div class="hero-mockup-wrapper">
+          <div class="hero-mockup">
+            <img src="assets/images/Logo Launcher Apps.png" alt="Tampilan Aplikasi ANTASAN e-Stroke Care" style="object-fit: contain; padding: 40px; background-color: #26356E;">
+          </div>
+          
+          <!-- Floating Card 1: Last BP Log -->
+          <div class="floating-card floating-card-1">
+            <div class="floating-icon green">
+              <i class="bx bx-heart-beat"></i>
+            </div>
+            <div class="floating-card-info">
+              <span class="floating-card-title">Tensi Terakhir</span>
+              <span class="floating-card-value">120/80 mmHg</span>
+            </div>
+          </div>
+          
+          <!-- Floating Card 2: Risk Level Alert -->
+          <div class="floating-card floating-card-2">
+            <div class="floating-icon red">
+              <i class="bx bx-error-circle"></i>
+            </div>
+            <div class="floating-card-info">
+              <span class="floating-card-title">Status Risiko</span>
+              <span class="floating-card-value" style="color: var(--accent-red)">Risiko Tinggi</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section id="features" class="section section-bg">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="badge badge-primary">Fitur Unggulan</span>
+        <h2>Mengapa Memilih ANTASAN e-Stroke Care?</h2>
+        <p>Dirancang khusus untuk menyesuaikan kebutuhan klinis dan kondisi lapangan masyarakat Desa Antasan Senor Ilir.</p>
+      </div>
+      
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon-wrapper">
+            <i class="bx bx-trending-up"></i>
+          </div>
+          <h3>Pemantauan Grafis Tensi</h3>
+          <p>Mencatat dan memvisualisasikan data tekanan darah secara dinamis. Memudahkan deteksi tren naik-turun tensi lengkap dengan klasifikasi risiko klinis (Tinggi, Sedang, Rendah).</p>
+        </div>
+        
+        <div class="feature-card">
+          <div class="feature-icon-wrapper">
+            <i class="bx bx-time-five"></i>
+          </div>
+          <h3>Jadwal Obat & Rehabilitasi</h3>
+          <p>Membantu Caregiver mematuhi jadwal minum obat harian dan membimbing latihan fisik rehabilitasi gerak (Range of Motion - ROM) sesuai program yang dipersonalisasi.</p>
+        </div>
+        
+        <div class="feature-card">
+          <div class="feature-icon-wrapper">
+            <i class="bx bx-chat"></i>
+          </div>
+          <h3>Feedback Klinis Terintegrasi</h3>
+          <p>Memungkinkan dokter atau perawat (Tenaga Kesehatan) untuk memantau data vital pasien dari jauh dan langsung mengirimkan catatan instruksi evaluasi medis.</p>
+        </div>
+        
+        <div class="feature-card">
+          <div class="feature-icon-wrapper">
+            <i class="bx bx-wifi-off"></i>
+          </div>
+          <h3>Dukungan Mode Offline</h3>
+          <p>Memiliki fitur offline caching cerdas. Kader kesehatan di lapangan tetap dapat mencatat data pemeriksaan pasien tanpa perlu khawatir saat kehilangan sinyal internet.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Collaboration & Workflows Section -->
+  <section id="collaboration" class="section">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="badge badge-primary">Alur Kolaborasi</span>
+        <h2>Tiga Peran, Satu Sistem Terintegrasi</h2>
+        <p>Menghubungkan keluarga, relawan kesehatan desa, dan fasilitas kesehatan profesional untuk memastikan penyembuhan stroke yang optimal.</p>
+      </div>
+      
+      <div class="roles-tabs">
+        <button class="role-tab-btn active" data-role="caregiver">
+          <i class="bx bx-home-alt-2"></i> Caregiver (Pendamping)
+        </button>
+        <button class="role-tab-btn" data-role="kader">
+          <i class="bx bx-user-voice"></i> Kader Kesehatan
+        </button>
+        <button class="role-tab-btn" data-role="nakes">
+          <i class="bx bx-plus-medical"></i> Tenaga Kesehatan (Nakes)
+        </button>
+      </div>
+      
+      <div class="roles-content-wrapper">
+        <!-- Caregiver Pane -->
+        <div class="role-pane active" data-role="caregiver">
+          <div class="role-info">
+            <span class="role-subtitle">Perawatan di Rumah</span>
+            <h3>Membimbing Pemulihan Harian Pasien</h3>
+            <p class="role-desc">Caregiver berperan penting dalam mendampingi pasien stroke dalam aktivitas keseharian mereka di rumah. Aplikasi mempermudah caregiver mengelola pengobatan dan latihan gerak.</p>
+            <div class="roles-features-list">
+              <div class="role-feature-item">
+                <div class="role-feature-icon"><i class="bx bx-check"></i></div>
+                <div class="role-feature-text">
+                  <h4>Pencatatan Obat Harian</h4>
+                  <p>Melihat daftar obat, jam minum, dosis, dan menandai jika obat sudah dikonsumsi guna menghindari kelupaan.</p>
+                </div>
+              </div>
+              <div class="role-feature-item">
+                <div class="role-feature-icon"><i class="bx bx-check"></i></div>
+                <div class="role-feature-text">
+                  <h4>Panduan Gerakan ROM</h4>
+                  <p>Menjalankan program latihan rehabilitasi harian disertai petunjuk video gerakan yang aman.</p>
+                </div>
+              </div>
+              <div class="role-feature-item">
+                <div class="role-feature-icon"><i class="bx bx-check"></i></div>
+                <div class="role-feature-text">
+                  <h4>Edukasi Stroke Mandiri</h4>
+                  <p>Membaca materi FAST (tanda stroke), TOGA Bawang Dayak, dan pola hidup sehat langsung di aplikasi.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="role-visual">
+            <div class="role-preview-card">
+              <div class="role-preview-header">
+                <i class="bx bx-home-heart role-preview-header-icon"></i>
+                <div class="role-preview-header-text">
+                  <h4>Beranda Caregiver</h4>
+                  <p>Pendampingan Pasien (Pak Budi)</p>
+                </div>
+              </div>
+              <div class="role-preview-body">
+                <div class="mock-item">
+                  <div class="mock-left">
+                    <div class="mock-icon green"><i class="bx bx-capsule"></i></div>
+                    <div class="mock-details">
+                      <span class="mock-name">Amlodipine 5 mg</span>
+                      <span class="mock-subtitle">08:00 WIB — Pasca Makan</span>
+                    </div>
+                  </div>
+                  <div class="mock-checkbox checked"><i class="bx bx-check"></i></div>
+                </div>
+                
+                <div class="mock-item">
+                  <div class="mock-left">
+                    <div class="mock-icon blue"><i class="bx bx-accessibility"></i></div>
+                    <div class="mock-details">
+                      <span class="mock-name">Latihan Gerak ROM</span>
+                      <span class="mock-subtitle">Durasi: 10 Menit</span>
+                    </div>
+                  </div>
+                  <div class="mock-checkbox"><i class="bx bx-check" style="opacity: 0;"></i></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Kader Pane -->
+        <div class="role-pane" data-role="kader">
+          <div class="role-info">
+            <span class="role-subtitle">Pemantauan Lapangan</span>
+            <h3>Melakukan Skrining & Monitoring Berkala</h3>
+            <p class="role-desc">Kader kesehatan menjembatani puskesmas/klinik dengan warga Desa Antasan Senor Ilir melalui pemeriksaan rutin di rumah-rumah pasien.</p>
+            <div class="roles-features-list">
+              <div class="role-feature-item">
+                <div class="role-feature-icon"><i class="bx bx-check"></i></div>
+                <div class="role-feature-text">
+                  <h4>Pendaftaran Pasien Baru</h4>
+                  <p>Mendaftarkan riwayat penyakit penyerta secara dinamis (Hipertensi, Diabetes Mellitus, dll) dan jenis stroke.</p>
+                </div>
+              </div>
+              <div class="role-feature-item">
+                <div class="role-feature-icon"><i class="bx bx-check"></i></div>
+                <div class="role-feature-text">
+                  <h4>Input Parameter Vital</h4>
+                  <p>Menginput tekanan darah, gula darah sewaktu (GDS), kolesterol (KOL), berat/tinggi badan (IMT), dan catatan gejala.</p>
+                </div>
+              </div>
+              <div class="role-feature-item">
+                <div class="role-feature-icon"><i class="bx bx-check"></i></div>
+                <div class="role-feature-text">
+                  <h4>Klasifikasi Risiko Instan</h4>
+                  <p>Sistem otomatis mengkategorikan status risiko berdasarkan input medis untuk menentukan tindak lanjut.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="role-visual">
+            <div class="role-preview-card">
+              <div class="role-preview-header">
+                <i class="bx bx-spreadsheet role-preview-header-icon"></i>
+                <div class="role-preview-header-text">
+                  <h4>Dashboard Kader</h4>
+                  <p>Daftar Pantauan Pasien</p>
+                </div>
+              </div>
+              <div class="role-preview-body">
+                <div class="mock-item">
+                  <div class="mock-left">
+                    <div class="mock-icon blue"><i class="bx bx-user"></i></div>
+                    <div class="mock-details">
+                      <span class="mock-name">Pak Budi (62 Th)</span>
+                      <span class="mock-subtitle">TD Terakhir: 160/95 mmHg</span>
+                    </div>
+                  </div>
+                  <span class="mock-badge red">Risiko Tinggi</span>
+                </div>
+                
+                <div class="mock-item">
+                  <div class="mock-left">
+                    <div class="mock-icon blue"><i class="bx bx-user"></i></div>
+                    <div class="mock-details">
+                      <span class="mock-name">Ibu Aminah (58 Th)</span>
+                      <span class="mock-subtitle">TD Terakhir: 125/82 mmHg</span>
+                    </div>
+                  </div>
+                  <span class="mock-badge green">Risiko Rendah</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Nakes Pane -->
+        <div class="role-pane" data-role="nakes">
+          <div class="role-info">
+            <span class="role-subtitle">Evaluasi & Rekomendasi</span>
+            <h3>Memberikan Dukungan Klinis Profesional</h3>
+            <p class="role-desc">Tenaga Kesehatan (Dokter/Perawat Puskesmas) memantau riwayat pasien secara klinis dan menyusun program pemulihan yang tepat sasaran.</p>
+            <div class="roles-features-list">
+              <div class="role-feature-item">
+                <div class="role-feature-icon"><i class="bx bx-check"></i></div>
+                <div class="role-feature-text">
+                  <h4>Analisis Grafik Tren Tensi</h4>
+                  <p>Melihat visualisasi fluktuasi tekanan darah pasien dari waktu ke waktu dengan tampilan grafik medis profesional.</p>
+                </div>
+              </div>
+              <div class="role-feature-item">
+                <div class="role-feature-icon"><i class="bx bx-check"></i></div>
+                <div class="role-feature-text">
+                  <h4>Pengaturan Program Harian</h4>
+                  <p>Memodifikasi daftar obat, dosis, dan meresepkan jenis latihan rehabilitasi fisik secara jarak jauh.</p>
+                </div>
+              </div>
+              <div class="role-feature-item">
+                <div class="role-feature-icon"><i class="bx bx-check"></i></div>
+                <div class="role-feature-text">
+                  <h4>Rekomendasi Medis (Feedback)</h4>
+                  <p>Menuliskan pesan saran atau catatan medis penting yang akan langsung muncul di beranda Caregiver.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="role-visual">
+            <div class="role-preview-card">
+              <div class="role-preview-header" style="background-color: var(--primary-light);">
+                <i class="bx bx-plus-medical role-preview-header-icon"></i>
+                <div class="role-preview-header-text">
+                  <h4>Layanan Nakes</h4>
+                  <p>Evaluasi Klinis Pasien</p>
+                </div>
+              </div>
+              <div class="role-preview-body">
+                <div class="mock-item" style="flex-direction: column; align-items: flex-start; gap: 8px;">
+                  <span class="mock-name" style="font-size: 10px; color: var(--primary-light); font-weight: 700; text-transform: uppercase;">Feedback Terkirim:</span>
+                  <p style="font-size: 11px; color: var(--text-secondary); line-height: 1.4; font-style: italic;">
+                    "Tensi Pak Budi masih di atas batas normal. Harap kurangi konsumsi garam berlebih, dampingi latihan gerak ROM tangan secara rutin 2x sehari, dan kontrol obat Amlodipine."
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Education Section -->
+  <section id="education" class="section section-bg">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="badge badge-primary">Edukasi Stroke</span>
+        <h2>Materi Edukasi Stroke Terintegrasi</h2>
+        <p>Konten edukasi tepercaya bersumber dari Buku Panduan Edu-Stroke Masyarakat dan Tim PPK Ormawa HIMA Jurusan Keperawatan FKIK ULM 2026.</p>
+      </div>
+      
+      <div class="education-tabs-wrapper">
+        <!-- Education Tabs Sidebar Menu -->
+        <div class="education-menu">
+          <button class="education-menu-btn active" data-edu="stroke">
+            <div class="education-menu-btn-left">
+              <i class="bx bx-info-circle"></i>
+              <span>Apa itu Stroke</span>
+            </div>
+            <i class="bx bx-chevron-right"></i>
+          </button>
+          
+          <button class="education-menu-btn" data-edu="fast">
+            <div class="education-menu-btn-left">
+              <i class="bx bx-error-alt" style="color: var(--accent-red);"></i>
+              <span>Kenali Tanda (FAST)</span>
+            </div>
+            <i class="bx bx-chevron-right"></i>
+          </button>
+          
+          <button class="education-menu-btn" data-edu="pencegahan">
+            <div class="education-menu-btn-left">
+              <i class="bx bx-shield-plus"></i>
+              <span>Pencegahan Stroke</span>
+            </div>
+            <i class="bx bx-chevron-right"></i>
+          </button>
+          
+          <button class="education-menu-btn" data-edu="perawatan">
+            <div class="education-menu-btn-left">
+              <i class="bx bx-heart"></i>
+              <span>Perawatan Pasca Stroke</span>
+            </div>
+            <i class="bx bx-chevron-right"></i>
+          </button>
+          
+          <button class="education-menu-btn" data-edu="toga">
+            <div class="education-menu-btn-left">
+              <i class="bx bx-leaf" style="color: var(--accent-green);"></i>
+              <span>TOGA Bawang Dayak</span>
+            </div>
+            <i class="bx bx-chevron-right"></i>
+          </button>
+          
+          <button class="education-menu-btn" data-edu="rehabilitasi">
+            <div class="education-menu-btn-left">
+              <i class="bx bx-accessibility" style="color: var(--accent-yellow);"></i>
+              <span>Latihan Rehabilitasi (ROM)</span>
+            </div>
+            <i class="bx bx-chevron-right"></i>
+          </button>
+        </div>
+        
+        <!-- Education Content Panes -->
+        <div class="education-panes">
+          <!-- Pane: Stroke -->
+          <div class="education-pane active" data-edu="stroke">
+            <h3 class="education-pane-title">Apa itu Stroke?</h3>
+            <div class="education-text-block">
+              <p>Stroke adalah gangguan fungsi otak yang terjadi ketika aliran darah ke otak tersumbat atau pembuluh darah di otak pecah. Ketika otak tidak mendapatkan aliran darah yang cukup, oksigen dan zat gizi tidak dapat sampai ke jaringan otak dengan baik. Akibatnya, fungsi tubuh dapat terganggu secara tiba-tiba.</p>
+              <p>Stroke dapat menimbulkan beberapa tanda, seperti wajah mencong, lengan atau kaki tiba-tiba lemah, bicara pelo, gangguan penglihatan, sakit kepala hebat mendadak, sulit berjalan, hingga penurunan kesadaran. Tanda-tanda tersebut harus dianggap serius karena dapat menunjukkan adanya gangguan pada otak.</p>
+              <p>Secara umum, stroke terbagi menjadi dua jenis, yaitu stroke iskemik dan stroke hemoragik. Stroke iskemik terjadi karena adanya sumbatan pada pembuluh darah otak, sedangkan stroke hemoragik terjadi karena pembuluh darah di otak pecah. Keduanya sama-sama berbahaya dan membutuhkan pemeriksaan serta penanganan medis.</p>
+              <p>Masyarakat tidak perlu menentukan sendiri jenis stroke yang dialami seseorang. Hal terpenting adalah mengenali tanda bahaya sejak awal, mencatat waktu pertama kali gejala muncul, dan segera membawa penderita ke fasilitas kesehatan. Semakin cepat pertolongan diberikan, semakin besar peluang untuk mencegah kerusakan otak yang lebih berat.</p>
+            </div>
+            <div class="education-pane-source">Sumber: Tim PPK Ormawa HIMA Jurusan Keperawatan FKIK ULM (2026).</div>
+          </div>
+          
+          <!-- Pane: FAST -->
+          <div class="education-pane" data-edu="fast">
+            <h3 class="education-pane-title">Kenali Tanda Stroke (FAST)</h3>
+            <div class="education-pane-img-wrapper">
+              <img src="assets/images/Pemeriksaan Tanda Awal Stroke.jpg" alt="Poster Pemeriksaan Tanda Awal Stroke (FAST)" class="education-pane-img">
+            </div>
+            <div class="education-text-block">
+              <p>FAST adalah cara sederhana untuk mengenali tanda awal stroke secara cepat, yaitu <strong>Face</strong> atau wajah mencong/tidak simetris, <strong>Arm</strong> atau lengan melemah, <strong>Speech</strong> atau bicara pelo/tidak jelas, dan <strong>Time</strong> yaitu segera mencari pertolongan medis.</p>
+              <p>Jika salah satu tanda muncul secara tiba-tiba, keluarga tidak perlu menunggu semua gejala lengkap, tetapi segera membawa penderita ke fasilitas kesehatan atau menghubungi layanan gawat darurat. Semakin cepat stroke dikenali, semakin besar peluang pasien mendapatkan penanganan yang tepat.</p>
+            </div>
+            
+            <div class="video-alert-box">
+              <h4>Video Edukasi FAST</h4>
+              <p>Pelajari cara mengenali tanda awal stroke (FAST) secara cepat melalui video edukasi PPK Ormawa ULM berikut.</p>
+              <button class="video-play-btn"><i class="bx bx-play-circle"></i> Putar Video Panduan</button>
+            </div>
+            <div class="education-pane-source">Sumber: Buku Panduan Edu-Stroke Masyarakat (2026).</div>
+          </div>
+          
+          <!-- Pane: Pencegahan -->
+          <div class="education-pane" data-edu="pencegahan">
+            <h3 class="education-pane-title">Pencegahan Stroke</h3>
+            <div class="education-text-block">
+              <p>Pencegahan stroke perlu dilakukan sejak dini dengan mengenali dan mengendalikan faktor risiko. Faktor risiko stroke yang sering ditemukan antara lain tekanan darah tinggi, gula darah tinggi, kolesterol tinggi, berat badan berlebih, merokok, kurang aktivitas fisik, dan pola makan yang tidak sehat. Faktor-faktor tersebut dapat merusak pembuluh darah dan meningkatkan kemungkinan terjadinya stroke.</p>
+              <p>Salah satu langkah penting dalam pencegahan stroke adalah pemeriksaan kesehatan secara rutin. Pemeriksaan sederhana seperti tekanan darah, gula darah, kolesterol, berat badan, tinggi badan, dan IMT dapat membantu masyarakat mengetahui kondisi kesehatannya lebih awal. Seseorang dapat merasa sehat, tetapi tekanan darah, gula darah, atau kolesterolnya sudah tinggi.</p>
+              <p>Pencegahan stroke juga dapat dilakukan dengan menerapkan perilaku hidup sehat. Masyarakat dianjurkan untuk menghindari asap rokok, membatasi makanan tinggi garam, gula, dan lemak, memperbanyak konsumsi sayur dan buah, rutin beraktivitas fisik, istirahat cukup, serta mengelola stres. Kebiasaan kecil yang dilakukan secara rutin dapat membantu menjaga kesehatan pembuluh darah.</p>
+              <p>Keluarga memiliki peran penting dalam pencegahan stroke. Keluarga dapat mengingatkan anggota keluarga untuk kontrol kesehatan, minum obat sesuai anjuran tenaga kesehatan, menjaga pola makan, menciptakan rumah bebas asap rokok, dan mengenali tanda bahaya stroke. Pencegahan stroke akan lebih berhasil apabila dilakukan bersama oleh individu, keluarga, kader, dan tenaga kesehatan.</p>
+            </div>
+            <div class="education-pane-source">Sumber: Tim PPK Ormawa HIMA Jurusan Keperawatan FKIK ULM (2026).</div>
+          </div>
+          
+          <!-- Pane: Perawatan -->
+          <div class="education-pane" data-edu="perawatan">
+            <h3 class="education-pane-title">Perawatan Pasca Stroke</h3>
+            <div class="education-text-block">
+              <p>Perawatan pasca stroke bertujuan membantu penyintas stroke pulih secara bertahap, mencegah komplikasi, dan meningkatkan kemandirian dalam aktivitas sehari-hari. Setelah mengalami stroke, penyintas dapat mengalami kelemahan anggota gerak, gangguan bicara, gangguan menelan, mudah lelah, perubahan emosi, atau kesulitan melakukan aktivitas harian.</p>
+              <p>Keluarga berperan besar dalam mendampingi penyintas stroke di rumah. Perawatan dapat dilakukan dengan membantu kebersihan diri, menjaga pola makan sehat, memastikan obat diminum sesuai anjuran, mendampingi kontrol ke fasilitas kesehatan, serta memperhatikan tanda bahaya yang mungkin muncul kembali. Dukungan keluarga juga dapat membantu penyintas merasa lebih tenang dan tidak merasa sendiri.</p>
+              <p>Pemantauan kondisi kesehatan perlu dilakukan secara rutin, terutama pada penyintas stroke yang memiliki hipertensi, diabetes melitus, kolesterol tinggi, atau riwayat penyakit lainnya. Pemeriksaan tekanan darah, gula darah, dan kolesterol dapat membantu keluarga mengetahui apakah faktor risiko sudah terkendali atau masih perlu penanganan lebih lanjut.</p>
+              <p>Perawatan pasca stroke tidak hanya berfokus pada fisik, tetapi juga pada dukungan emosional dan sosial. Penyintas stroke perlu diberi semangat, dilibatkan dalam aktivitas sesuai kemampuan, dan tidak dipaksa melakukan sesuatu di luar batas kondisinya. Apabila muncul gejala seperti wajah mencong kembali, bicara pelo, kelemahan mendadak, sakit kepala hebat, atau penurunan kesadaran, keluarga harus segera membawa penyintas ke fasilitas kesehatan.</p>
+            </div>
+            <div class="education-pane-source">Sumber: Tim PPK Ormawa HIMA Jurusan Keperawatan FKIK ULM (2026).</div>
+          </div>
+          
+          <!-- Pane: TOGA -->
+          <div class="education-pane" data-edu="toga">
+            <h3 class="education-pane-title">TOGA Bawang Dayak</h3>
+            <div class="education-pane-img-wrapper">
+              <img src="assets/images/toga bawang dayak.jpeg" alt="Tanaman Obat Bawang Dayak" class="education-pane-img">
+            </div>
+            <div class="education-text-block">
+              <p>Bawang Dayak merupakan salah satu tanaman obat keluarga atau TOGA yang banyak dimanfaatkan oleh masyarakat, khususnya di Kalimantan. Tanaman ini dikenal dengan umbi berwarna merah keunguan dan dapat ditanam di pekarangan rumah atau dalam pot. Bawang Dayak mudah dibudidayakan sehingga dapat menjadi pilihan tanaman herbal keluarga.</p>
+              <p>Dalam pemanfaatannya, Bawang Dayak dapat diolah menjadi beberapa bentuk sederhana, seperti seduhan, rebusan, atau simplisia kering. Sebelum diolah, umbi Bawang Dayak perlu dicuci hingga bersih agar aman digunakan. Pengolahan yang tepat penting untuk menjaga kebersihan dan kualitas bahan herbal.</p>
+              <p>Bawang Dayak memiliki kandungan senyawa aktif, seperti flavonoid, alkaloid, saponin, tanin, fenolik, dan antioksidan. Kandungan tersebut berpotensi membantu menjaga kesehatan tubuh dan mendukung pemeliharaan kesehatan secara umum. Dalam konteks stroke, Bawang Dayak dapat digunakan sebagai pendukung gaya hidup sehat, bukan sebagai pengobatan utama.</p>
+              <p>Penggunaan Bawang Dayak harus tetap dilakukan secara bijak. Herbal tidak boleh digunakan secara berlebihan dan tidak boleh menggantikan obat atau terapi medis dari tenaga kesehatan. Masyarakat tetap perlu melakukan pemeriksaan kesehatan rutin, menjaga pola makan, beraktivitas fisik, istirahat cukup, dan berkonsultasi dengan tenaga kesehatan apabila memiliki penyakit tertentu atau sedang mengonsumsi obat rutin.</p>
+            </div>
+            
+            <div class="video-alert-box" style="background-color: var(--accent-green-light); border-color: var(--accent-green-border);">
+              <h4>Video Edukasi Bawang Dayak</h4>
+              <p>Pelajari cara pengolahan dan pemanfaatan Bawang Dayak sebagai tanaman obat keluarga melalui video berikut.</p>
+              <button class="video-play-btn" style="background-color: var(--accent-green);"><i class="bx bx-play-circle"></i> Putar Video Panduan</button>
+            </div>
+            <div class="education-pane-source">Sumber: Tim PPK Ormawa HIMA Jurusan Keperawatan FKIK ULM (2026).</div>
+          </div>
+          
+          <!-- Pane: Rehabilitasi -->
+          <div class="education-pane" data-edu="rehabilitasi">
+            <h3 class="education-pane-title">Latihan Rehabilitasi (ROM)</h3>
+            <div class="education-pane-img-wrapper">
+              <img src="assets/images/Latihan Rehabilitasi.png" alt="Latihan Gerakan Rehabilitasi Fisik ROM" class="education-pane-img">
+            </div>
+            <div class="education-text-block">
+              <p>Latihan rehabilitasi pasca stroke bertujuan membantu penyintas mempertahankan kemampuan gerak, mengurangi kekakuan, dan melatih kembali fungsi tubuh yang terganggu. Latihan dilakukan secara bertahap sesuai kemampuan penyintas dan sebaiknya mengikuti arahan tenaga kesehatan.</p>
+              <p>Latihan yang dapat dilakukan antara lain latihan rentang gerak atau ROM, latihan menggenggam, latihan menggerakkan tangan dan kaki, latihan duduk, latihan berdiri, serta latihan berjalan sesuai kondisi penyintas. Latihan sederhana ini dapat membantu mencegah kekakuan sendi dan mendukung pemulihan aktivitas sehari-hari.</p>
+              <p>Keluarga perlu mendampingi penyintas saat latihan agar latihan berjalan aman. Latihan tidak boleh dipaksakan, terutama jika penyintas merasa nyeri, sangat lelah, pusing, sesak, atau mengalami keluhan lain. Jika muncul keluhan selama latihan, kegiatan perlu dihentikan sementara dan dikonsultasikan kepada tenaga kesehatan.</p>
+              <p>Latihan rehabilitasi akan lebih bermanfaat jika dilakukan secara rutin, sabar, dan konsisten. Perubahan kemampuan penyintas stroke biasanya membutuhkan waktu, sehingga keluarga perlu memberikan dukungan dan motivasi. Dengan latihan yang terarah, penyintas stroke diharapkan dapat lebih mandiri dan memiliki kualitas hidup yang lebih baik.</p>
+            </div>
+            
+            <div class="video-alert-box" style="background-color: var(--accent-yellow-light); border-color: var(--accent-yellow-border);">
+              <h4>Video Gerakan ROM</h4>
+              <p>Pelajari contoh gerakan Range of Motion (ROM) melalui video panduan resmi Keperawatan FKIK ULM berikut agar latihan mandiri di rumah dilakukan secara aman dan benar.</p>
+              <button class="video-play-btn" style="background-color: #D97706;"><i class="bx bx-play-circle"></i> Putar Video Gerakan</button>
+            </div>
+            <div class="education-pane-source">Sumber: Tim PPK Ormawa HIMA Jurusan Keperawatan FKIK ULM (2026).</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Download & Card Section -->
+  <section id="download" class="section download-section">
+    <div class="container download-grid">
+      <div class="download-content">
+        <h2>Dapatkan Aplikasi ANTASAN</h2>
+        <p>Mulai pemantauan mandiri kesehatan pasca-stroke hari ini demi mencegah serangan sekunder dan mempercepat rehabilitasi penderita di rumah.</p>
+        
+        <div class="download-buttons">
+          <a href="#" class="btn btn-outline-white" onclick="alert('Pengajuan aplikasi ke Google Play Console sedang berlangsung. Silakan hubungi Kader Kesehatan Desa Antasan untuk panduan instalasi file APK versi pengujian lokal.'); return false;">
+            <i class="bx bxl-play-store"></i> Google Play Store (Coming Soon)
+          </a>
+          <a href="#" class="btn btn-primary" style="background-color: #FFFFFF; color: var(--primary);" onclick="alert('Sedang menyiapkan file APK. Hubungi admin PPK Ormawa FKIK ULM untuk instalasi lokal.'); return false;">
+            <i class="bx bx-download"></i> Unduh File APK (Lokal)
+          </a>
+        </div>
+        
+        <div class="download-info-notes">
+          <div class="download-note-item">
+            <i class="bx bx-check-circle"></i>
+            <span>Dukungan penuh untuk Android 8.0 (Oreo) ke atas</span>
+          </div>
+          <div class="download-note-item">
+            <i class="bx bx-check-circle"></i>
+            <span>Ukuran file ringan & optimal untuk HP RAM rendah</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="download-visual">
+        <img src="assets/images/Logo Launcher Apps.png" alt="Icon ANTASAN e-Stroke Care" class="download-visual-mockup" style="background-color: #FFF; padding: 24px;">
+      </div>
+    </div>
+  </section>
+
+  <!-- Download Kartu Cerdik -->
+  <section class="section">
+    <div class="container">
+      <div class="metadata-card">
+        <div class="metadata-visual">
+          <!-- Utilizing the logo/education icon as placeholder or we can use another asset -->
+          <img src="assets/images/Pemeriksaan Tanda Awal Stroke.jpg" alt="Preview Kartu Cerdik">
+        </div>
+        <div class="metadata-info">
+          <span class="badge badge-primary">Download Gratis</span>
+          <h3 style="margin-top: 10px;">Buku Panduan & Kartu CERDIK</h3>
+          <p>
+            Unduh kartu skrining mandiri CERDIK (Cek kesehatan berkala, Enyahkan asap rokok, Rajin aktivitas fisik, Diet seimbang, Istirahat cukup, Kelola stres) dalam format PDF resmi dari FKIK Universitas Lambung Mangkurat untuk mempermudah monitoring harian keluarga Anda.
+          </p>
+          <a href="assets/files/KARTU CERDIK.pdf" download class="btn btn-secondary">
+            <i class="bx bx-file"></i> Unduh KARTU CERDIK (PDF)
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Accordion Section -->
+  <section id="faq" class="section section-bg">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="badge badge-primary">Tanya Jawab</span>
+        <h2>Pertanyaan yang Sering Diajukan</h2>
+        <p>Klarifikasi hal mendasar mengenai aplikasi dan sistem pendampingan stroke di Desa Antasan Senor Ilir.</p>
+      </div>
+      
+      <div class="faq-grid">
+        <div class="faq-item">
+          <button class="faq-question-btn">
+            <span>Siapa saja yang dapat menggunakan aplikasi ini?</span>
+            <i class="bx bx-chevron-down faq-toggle-icon"></i>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Aplikasi ini dikembangkan untuk 3 kelompok pengguna utama di Desa Antasan Senor Ilir: Caregiver (anggota keluarga yang mendampingi pasien stroke di rumah), Kader Kesehatan Desa (relawan yang melakukan skrining berkala), dan Tenaga Kesehatan (perawat/dokter dari Puskesmas/fasilitas kesehatan setempat).
+            </div>
+          </div>
+        </div>
+        
+        <div class="faq-item">
+          <button class="faq-question-btn">
+            <span>Bagaimana jika di area rumah saya tidak ada koneksi internet?</span>
+            <i class="bx bx-chevron-down faq-toggle-icon"></i>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Aplikasi ANTASAN e-Stroke Care dilengkapi dengan fitur offline caching. Kader kesehatan tetap dapat mendaftarkan pasien dan mencatat data tensi di lapangan tanpa internet. Data akan disimpan aman di memori handphone lokal dan otomatis tersinkronisasi ke server pusat setelah handphone terhubung kembali ke jaringan internet.
+            </div>
+          </div>
+        </div>
+        
+        <div class="faq-item">
+          <button class="faq-question-btn">
+            <span>Apakah video tutorial rehabilitasi ROM dapat diakses tanpa kuota tinggi?</span>
+            <i class="bx bx-chevron-down faq-toggle-icon"></i>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Materi gerakan ROM disajikan dalam bentuk infografis gambar yang sangat hemat kuota langsung di dalam aplikasi. Selain itu, video tutorial terintegrasi dengan pemutar YouTube iframe yang secara otomatis menyesuaikan resolusi video dengan kecepatan internet Anda untuk menghemat kuota.
+            </div>
+          </div>
+        </div>
+        
+        <div class="faq-item">
+          <button class="faq-question-btn">
+            <span>Bagaimana cara mendapatkan kredensial login akun?</span>
+            <i class="bx bx-chevron-down faq-toggle-icon"></i>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Akun kader kesehatan dan tenaga kesehatan didaftarkan oleh administrator sistem. Bagi caregiver (pendamping keluarga), akun didaftarkan langsung oleh Kader Kesehatan Desa Antasan Senor Ilir saat melakukan pendataan riwayat pasien pertama kali di rumah.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Partners & Organization Section -->
+  <section class="partners-section">
+    <div class="container partners-flex">
+      <div class="partner-logo-wrapper">
+        <i class="bx bx-award" style="font-size: 36px; color: var(--primary);"></i>
+        <div class="partner-logo-text">
+          PPK Ormawa FKIK ULM 2026
+          <span>HIMA Jurusan Keperawatan</span>
+        </div>
+      </div>
+      <div class="partner-logo-wrapper">
+        <i class="bx bx-buildings" style="font-size: 36px; color: var(--primary);"></i>
+        <div class="partner-logo-text">
+          Universitas Lambung Mangkurat
+          <span>Fakultas Kedokteran dan Ilmu Kesehatan</span>
+        </div>
+      </div>
+      <div class="partner-logo-wrapper">
+        <i class="bx bx-map-pin" style="font-size: 36px; color: var(--primary);"></i>
+        <div class="partner-logo-text">
+          Martapura Timur, Banjar
+          <span>Desa Antasan Senor Ilir</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-column">
+        <div class="footer-logo">
+          <img src="assets/images/logo_antasan.png" alt="Logo ANTASAN" class="footer-logo-img">
+          <span class="footer-logo-text">ANTASAN e-Stroke Care</span>
+        </div>
+        <p class="footer-desc">
+          Sistem telenursing stroke mandiri hasil pengabdian masyarakat mahasiswa Program Studi Keperawatan FKIK Universitas Lambung Mangkurat di Desa Antasan Senor Ilir.
+        </p>
+      </div>
+      
+      <div class="footer-column">
+        <h4>Navigasi Cepat</h4>
+        <ul class="footer-links">
+          <li><a href="#home" class="footer-link">Beranda</a></li>
+          <li><a href="#features" class="footer-link">Fitur Utama</a></li>
+          <li><a href="#collaboration" class="footer-link">Alur Kerja</a></li>
+          <li><a href="#education" class="footer-link">Edukasi Stroke</a></li>
+          <li><a href="privacy-policy.html" class="footer-link" style="color: #60A5FA; font-weight: 600;">Kebijakan Privasi</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-column">
+        <h4>Kontak & Kesekretariatan</h4>
+        <div class="footer-contact-list">
+          <div class="footer-contact-item">
+            <i class="bx bx-map"></i>
+            <span>
+              Jl. A. Yani Km. 36, Banjarbaru, Kalimantan Selatan, 70714.<br>
+              <strong>Fakultas Kedokteran dan Ilmu Kesehatan ULM</strong>
+            </span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="bx bx-envelope"></i>
+            <span>
+              himakep.fkik@ulm.ac.id
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="container footer-bottom">
+      <p class="footer-copy">
+        &copy; 2026 Tim PPK Ormawa HIMA Jurusan Keperawatan FKIK ULM. Hak Cipta Dilindungi.
+      </p>
+      <div class="footer-bottom-links">
+        <a href="privacy-policy.html" class="footer-bottom-link">Kebijakan Privasi (Privacy Policy)</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- YouTube Video Player Modal Popup Overlay -->
+  <div class="video-modal-overlay">
+    <div class="video-modal-container">
+      <button class="video-modal-close" aria-label="Tutup Video">&times;</button>
+      <iframe src="" class="video-modal-iframe" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
+  </div>
+
+  <!-- JavaScript Main Script -->
+  <script src="js/main.js"></script>
+</body>
+</html>
